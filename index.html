@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ Card</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-t from-violet-500 to-purple-400 min-h-screen flex items-center justify-center font-sans">
+  <div class="relative">
+  <main class="flex flex-col sm:flex-row bg-white rounded-3xl shadow-xl max-w-4xl w-full overflow-visible md:overflow-hidden relative sm:p-0 p-6">
+    <!-- Ilustración -->
+    <div class="relative w-full sm:w-1/2 flex items-center justify-center sm:justify-start sm:pl-12 min-h-[120px]">
+
+      <!-- Fondo desktop -->
+      <img src="./assets/images/bg-pattern-desktop.svg" 
+        alt="" 
+        class="absolute z-0 w-full h-full -left-[62%] -top-[12%] scale-[1.9] object-cover hidden md:block">
+
+      <!-- Fondo mobile -->
+      <img src="./assets/images/bg-pattern-mobile.svg" 
+        alt="" 
+        class="absolute inset-0 z-0 -top-5 w-full h-full object-contain block md:hidden">
+
+      <!-- Mujer desktop -->
+      <img src="./assets/images/illustration-woman-online-desktop.svg" 
+        alt="" 
+        class="relative z-10 mt-19 -left-[28%] hidden md:block">
+
+      <!-- Mujer mobile -->
+      <img src="./assets/images/illustration-woman-online-mobile.svg" 
+        alt="" 
+        class="absolute z-10 -top-40 block md:hidden">
+      
+
+    </div>
+
+    <!-- Contenido FAQ -->
+    <div class="w-full sm:w-1/2 p-6 sm:p-10 max-w-[306px] md:max-w-[600px]">
+      <h1 class="text-3xl sm:text-4xl text-center sm:text-left font-bold text-neutral-800 mb-6">
+        FAQ
+      </h1>
+
+      <!-- Preguntas -->
+      <div class="space-y-4">
+        <div class="faq-item border-b border-gray-200 pb-4">
+          <div class="faq-label flex justify-between items-center cursor-pointer">
+            <h3 class="text-sm text-neutral-800 transition-all">How many team members can I invite?</h3>
+            <img src="./assets/images/icon-arrow-down.svg" class="transition-transform duration-300 w-3 arrow-icon" alt="arrow" />
+          </div>
+          <p class="faq-content text-xs text-gray-500 mt-2 hidden">
+            You can invite up to 2 additional users on the Free plan. There is no limit on team members for the Premium plan.
+          </p>
+        </div>
+
+        <div class="faq-item border-b border-gray-200 pb-4">
+          <div class="faq-label flex justify-between items-center cursor-pointer">
+            <h3 class="text-sm text-neutral-800 transition-all">What is the maximum file upload size?</h3>
+            <img src="./assets/images/icon-arrow-down.svg" class="transition-transform duration-300 w-3 arrow-icon" alt="arrow" />
+          </div>
+          <p class="faq-content text-xs text-gray-500 mt-2 hidden">
+            No more than 2GB. All files in your account must fit your allotted storage space.
+          </p>
+        </div>
+
+        <div class="faq-item border-b border-gray-200 pb-4">
+          <div class="faq-label flex justify-between items-center cursor-pointer">
+            <h3 class="text-sm text-neutral-800 transition-all">How do I reset my password?</h3>
+            <img src="./assets/images/icon-arrow-down.svg" class="transition-transform duration-300 w-3 arrow-icon" alt="arrow" />
+          </div>
+          <p class="faq-content text-xs text-gray-500 mt-2 hidden">
+            Click “Forgot password” from the login page or “Change password” from your profile page.
+          </p>
+        </div>
+
+        <div class="faq-item border-b border-gray-200 pb-4">
+          <div class="faq-label flex justify-between items-center cursor-pointer">
+            <h3 class="text-sm text-neutral-800 transition-all">Can I cancel my subscription?</h3>
+            <img src="./assets/images/icon-arrow-down.svg" class="transition-transform duration-300 w-3 arrow-icon" alt="arrow" />
+          </div>
+          <p class="faq-content text-xs text-gray-500 mt-2 hidden">
+            Yes! Send us a message and we’ll process your request no questions asked.
+          </p>
+        </div>
+
+        <div class="faq-item border-b border-gray-200 pb-4">
+          <div class="faq-label flex justify-between items-center cursor-pointer">
+            <h3 class="text-sm text-neutral-800 transition-all">Do you provide additional support?</h3>
+            <img src="./assets/images/icon-arrow-down.svg" class="transition-transform duration-300 w-3 arrow-icon" alt="arrow" />
+          </div>
+          <p class="faq-content text-xs text-gray-500 mt-2 hidden">
+            Chat and email support is available 24/7. Phone lines are open during normal business hours.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Box desktop-->
+  <img src="./assets/images/illustration-box-desktop.svg" 
+    alt="Box desktop" 
+    class="absolute -left-[12%] top-[38%] z-20 hidden md:block">
+  </div>
+  <!-- Script para interacción -->
+  <script>
+    document.querySelectorAll('.faq-label').forEach(label => {
+      label.addEventListener('click', () => {
+        const content = label.nextElementSibling;
+        const title = label.querySelector('h3');
+        const icon = label.querySelector('.arrow-icon');
+        
+
+        content.classList.toggle('hidden');
+        title.classList.toggle('font-bold');
+        icon.classList.toggle('rotate-180');
+        
+      });
+    });
+  </script>
+</body>
+</html>
